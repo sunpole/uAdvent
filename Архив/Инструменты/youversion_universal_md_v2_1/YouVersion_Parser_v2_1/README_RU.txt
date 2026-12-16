@@ -2,7 +2,7 @@
 
 КОРОТКО:
 1. Распакуйте сюда, например:
-   C:\!CODE_CLUB\new 2026\021_uAdvent\Parser_v2_1\
+   C:\!CODE_CLUB\2026\021_uAdvent\Parser_v2_1\
 2. Дважды щёлкните START.cmd.
 3. Вставьте ссылку на план, например:
    https://www.bible.com/ru/reading-plans/22246

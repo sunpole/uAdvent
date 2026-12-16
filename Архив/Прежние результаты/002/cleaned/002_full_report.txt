@@ -1,6 +1,6 @@
 Статус: ГОТОВО
-Папка: C:\!CODE_CLUB\new 2026\021_uAdvent\002
-Результат: C:\!CODE_CLUB\new 2026\021_uAdvent\002\cleaned\002_full.md
+Папка: C:\!CODE_CLUB\2026\021_uAdvent\002
+Результат: C:\!CODE_CLUB\2026\021_uAdvent\002\cleaned\002_full.md
 Название плана: Весело и ярко: празднуем Рождество каждый день
 Исходных Markdown-файлов: 1
 Просмотрено страниц: 8

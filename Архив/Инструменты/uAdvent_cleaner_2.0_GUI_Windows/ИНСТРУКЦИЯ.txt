@@ -11,12 +11,12 @@ uAdvent Cleaner 2.0 — очистка и объединение планов Yo
 КАК ЗАПУСТИТЬ В WINDOWS
   1. Убедитесь, что Python 3.9+ установлен (проверьте командой py -3 --version).
   2. Распакуйте ВСЕ файлы этого архива в папку
-       C:\!CODE_CLUB\new 2026\021_uAdvent\uAdvent_cleaner_windows
+       C:\!CODE_CLUB\2026\021_uAdvent\uAdvent_cleaner_windows
      Если старая версия уже там — замените её файлами из этого архива.
   3. Дважды нажмите START_GUI.vbs — появится графическое окно.
      Если VBS запрещён политикой Windows, запустите ЗАПУСТИТЬ_ОЧИСТКУ.cmd.
   4. Кнопкой «Выбрать папку...» укажите:
-       C:\!CODE_CLUB\new 2026\021_uAdvent
+       C:\!CODE_CLUB\2026\021_uAdvent
      для всех планов сразу, ИЛИ вложенную папку 001, 002, 003 для одного плана.
   5. Нажмите «Очистить и объединить».
 
@@ -48,7 +48,7 @@ uAdvent Cleaner 2.0 — очистка и объединение планов Yo
   • Если другие шаблоны YouVersion отличаются, проверьте предупреждения и результат.
 
 ЗАПУСК ИЗ POWERSHELL (необязательно)
-  py -3 "C:\!CODE_CLUB\new 2026\021_uAdvent\uAdvent_cleaner_windows\clean_advent.py" "C:\!CODE_CLUB\new 2026\021_uAdvent"
+  py -3 "C:\!CODE_CLUB\2026\021_uAdvent\uAdvent_cleaner_windows\clean_advent.py" "C:\!CODE_CLUB\2026\021_uAdvent"
 
 Требования: Windows 10/11, Python 3.9+, PowerShell 5.1, стандартные
 Windows Forms. Никаких дополнительных библиотек устанавливать не нужно.

@@ -1,6 +1,6 @@
 Статус: ГОТОВО
-Папка: C:\!CODE_CLUB\new 2026\021_uAdvent\001
-Результат: C:\!CODE_CLUB\new 2026\021_uAdvent\001\cleaned\001_full.md
+Папка: C:\!CODE_CLUB\2026\021_uAdvent\001
+Результат: C:\!CODE_CLUB\2026\021_uAdvent\001\cleaned\001_full.md
 Название плана: ДЕТЯМ о РОЖДЕСТВЕ
 Исходных Markdown-файлов: 8
 Просмотрено страниц: 8

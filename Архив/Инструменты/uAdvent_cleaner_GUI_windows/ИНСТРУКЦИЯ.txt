@@ -16,11 +16,11 @@
 
 ПРИМЕР
 ------
-Источник: C:\!CODE_CLUB\new 2026\021_uAdvent\001
-Результат: C:\!CODE_CLUB\new 2026\021_uAdvent\001\cleaned\001_full.md
-Отчёт:    C:\!CODE_CLUB\new 2026\021_uAdvent\001\cleaned\001_full_report.txt
+Источник: C:\!CODE_CLUB\2026\021_uAdvent\001
+Результат: C:\!CODE_CLUB\2026\021_uAdvent\001\cleaned\001_full.md
+Отчёт:    C:\!CODE_CLUB\2026\021_uAdvent\001\cleaned\001_full_report.txt
 
-Если выбрать C:\!CODE_CLUB\new 2026\021_uAdvent, будут обработаны
+Если выбрать C:\!CODE_CLUB\2026\021_uAdvent, будут обработаны
 все ЕГО НЕПОСРЕДСТВЕННЫЕ подпапки, где находятся файлы .md.
 Папка 002 содержит один большой исходный файл: корректность его
 распознавания зависит от того, есть ли в нём строки «День N из M».
@@ -29,4 +29,4 @@
 ИСТОЧНИКИ НЕ ИЗМЕНЯЮТСЯ. ПРИ ОШИБКЕ ЧИТАЙТЕ ОТЧЁТ И ЛОГ В ОКНЕ.
 
 Дополнительный способ для опытных пользователей:
-  py -3 clean_advent.py "C:\!CODE_CLUB\new 2026\021_uAdvent\001"
+  py -3 clean_advent.py "C:\!CODE_CLUB\2026\021_uAdvent\001"

@@ -2,7 +2,7 @@ YouVersion -> один Markdown-файл — версия 2.2
 
 КАК ЗАПУСТИТЬ
 1. Распакуйте YouVersion_Parser_v2_2 в папку проекта:
-   C:\!CODE_CLUB\new 2026\021_uAdvent\YouVersion_Parser_v2_2\
+   C:\!CODE_CLUB\2026\021_uAdvent\YouVersion_Parser_v2_2\
 2. Дважды щёлкните START.cmd.
 3. Введите ссылку на любой публичный план, например:
    https://www.bible.com/ru/reading-plans/17399
